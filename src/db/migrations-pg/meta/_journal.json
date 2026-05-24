@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1771775662160,
+      "tag": "0000_clammy_crusher_hogan",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1771956582814,
+      "tag": "0001_slippery_strong_guy",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1779583976310,
+      "tag": "0002_bumpy_wiccan",
+      "breakpoints": true
+    }
+  ]
+}
